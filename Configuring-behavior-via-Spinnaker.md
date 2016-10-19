@@ -55,6 +55,6 @@ example config shown above, Chaos Monkey will not terminate instances in the
 prod account in the us-west-2 region with a stack of "staging" and a blank
 detail field.
 
-The exception field also supports a wildcard, `*`, which matches everything. IN
+The exception field also supports a wildcard, `*`, which matches everything. In
 the example above, Chaos Monkey will also not terminate any instances in the
 test account, regardless of region, stack or detail.
