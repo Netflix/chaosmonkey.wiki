@@ -1,1 +1,14 @@
-TODO
+A tracker is used to record termination events in some sort of external system.
+Inside Netflix, we use trackers to record terminations to
+[Atlas](https://github.com/netflix/atlas/wiki) (our metrics system) and to
+Chronos, our event tracking system[^1].
+
+If you wish to record terminations with some external system, you need to:
+
+1. Give your tracker a name
+1. Implement a type in Go that implements the [Tracker](https://godoc.org/github.com/netflix/chaosmonkey/#Tracker) interface.
+1. Modify [tracker.go](https://github.com/Netflix/chaosmonkey/blob/master/tracker/tracker.go)
+   so that it recognizes your tracker
+1. Edit your config file to specify your tracker.
+
+[^1]: Unfortunately, we cannot release either of these as open source.
