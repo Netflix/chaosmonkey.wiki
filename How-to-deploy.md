@@ -3,7 +3,7 @@
 * [Spinnaker]
 * MySQL
 
-To use Chaos Monkey, you must be using [Spinnaker]. Spinnaker is the
+To use this version of Chaos Monkey, you must be using [Spinnaker] to manage your applications. Spinnaker is the
 continuous delivery platform that we use at Netflix.
 
 Chaos Monkey also requires a MySQL database.
