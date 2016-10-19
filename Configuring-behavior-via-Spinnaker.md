@@ -5,7 +5,7 @@ Click on the "Config" tab in Spinnaker. There should be a "Chaos Monkey"
 widget where you can enable/disable Chaos Monkey for the app, as well as
 configure its behavior.
 
-![config](config.png "config dialog")
+[[https://github.com/Netflix/chaosmonkey/blob/master/config.png]]
 
 ## Termination frequency
 
