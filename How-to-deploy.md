@@ -91,7 +91,7 @@ schedule and to enforce a minimum time between terminations. (By default, Chaos
 Monkey will not terminate more than one instance per day per group).
 
 Set up a MySQL database named chaosmonkey with the following schema (can also be
-found in [mysql_schemas](https://github.com/netflix/chaosmonkey/tree/master/mysql_schemas) directory)
+found in [mysql_schema](https://github.com/netflix/chaosmonkey/tree/master/mysql_schema) directory)
 
 ```
 CREATE TABLE IF NOT EXISTS schedules (
