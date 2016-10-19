@@ -10,6 +10,7 @@ If you wish to record terminations with some external system, you need to:
 1. Modify [github.com/netflix/chaosmonkey/tracker/getTracker](https://github.com/Netflix/chaosmonkey/blob/master/tracker/tracker.go)
    so that it recognizes your tracker.
 1. Edit your config file to specify your tracker.
+
 ---
 
 <sup>1</sup>Unfortunately, we are unable to release either of these trackers as
