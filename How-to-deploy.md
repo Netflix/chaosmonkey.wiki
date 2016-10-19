@@ -1,6 +1,6 @@
 We currently don't have a streamlined process for deploying Chaos Monkey. This
 page describes the manual steps required to build and deploy. A great way to
-contribute to this project would be to contribute a Dockerfile to make it easier
+contribute to this project would be to use Docker containers to make it easier
 for other users to get up and running quickly.
 
 ## Prerequisites
