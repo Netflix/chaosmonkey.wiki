@@ -1,4 +1,7 @@
-The config file is in [TOML] format. Here is an example configuration file:
+The config file is in [TOML] format.
+
+## Example
+Here is an example configuration file:
 
 [TOML]: https://github.com/toml-lang/toml
 
@@ -23,6 +26,8 @@ Note that while the field is called "encrypted_password", you should put the
 unencrypted version of your password here. Chaos Monkey currently only ships
 with a no-op (do nothing) password decryptor.
 
+
+### Defaults
 
 The following example shows all of the default values:
 
