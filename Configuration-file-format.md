@@ -1,6 +1,15 @@
 The config file is in [TOML] format.
 
+Chaos Monkey will look for a file named `chaosmonkey.toml` in the following
+locations:
+
+ * `.` (current directory)
+ * `/apps/chaosmonkey`
+ * `/etc`
+ * `/etc/chaosmonkey`
+
 ## Example
+
 Here is an example configuration file:
 
 [TOML]: https://github.com/toml-lang/toml
