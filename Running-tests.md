@@ -21,7 +21,7 @@ The simplest way to run these tests is to install Docker on your local machine.
 These tests use the `mysql:5.6` container (version 5.6 is used to ensure
 compatibility with [Amazon Aurora][1]).
 
-Note that if you are on macOS, you must use [Docker for Mac][1], not Docker
+Note that if you are on macOS, you must use [Docker for Mac][2], not Docker
 Toolbox. Otherwise, the Docker containers will not be accessible at 127.0.0.1.
 
 
