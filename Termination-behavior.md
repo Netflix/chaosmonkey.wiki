@@ -2,8 +2,8 @@
 
 Chaos Monkey will only consider server groups eligible for termination if they
 are marked as enabled by Spinnaker.  The Spinnaker API exposes an *isDisabled*
-boolean flag to indicate whether a group is disabled. Chaos Monkey filter on
-this to ensure that it only terminate from active groups.
+boolean flag to indicate whether a group is disabled. Chaos Monkey filters on
+this to ensure that it only terminates from active groups.
 
 ## Probability
 
