@@ -2,6 +2,7 @@
 * [[How to deploy]]
 * [[Configuration file format]]
 * [[Configuring behavior via Spinnaker]]
+* [[Termination behavior]]
 * Implementing your own
   * [[Tracker]]
   * [[Error counter]]
