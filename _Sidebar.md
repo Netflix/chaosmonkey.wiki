@@ -10,4 +10,4 @@
   * [[Outage checker]]
 * Development
   * [[Running tests]]
-  * [[Running locally]
+  * [[Running locally]]
