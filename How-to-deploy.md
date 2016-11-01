@@ -84,36 +84,16 @@ Spinnaker website.
 
 
 
-## Set up the MySQL database
+## Create the MySQL database
 
-Chaos Monkey uses a MySQL database as a backend to record daily termination
+Chaos Monkey uses a MySQL database as a backend to record a daily termination
 schedule and to enforce a minimum time between terminations. (By default, Chaos
 Monkey will not terminate more than one instance per day per group).
 
-Set up a MySQL database named chaosmonkey with the following schema (can also be
-found in [mysql_schema](https://github.com/netflix/chaosmonkey/tree/master/mysql_schema) directory)
+Log in to your MySQL deployment and create a database named `chaosmonkey`:
 
 ```
-CREATE TABLE IF NOT EXISTS schedules (
-    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    date DATE NOT NULL,
-    entry TEXT NOT NULL,
-    INDEX date_index (date)
-)jj
-ENGINE=InnoDB;
-
-CREATE TABLE IF NOT EXISTS schedules (
-    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    date         DATE NOT NULL,        -- date of termination schedule, in local time zone
-    time         DATETIME NOT NULL,    -- time in UTC. Because of time difference, may differ from date
-    app          VARCHAR(512) NOT NULL,
-    account      VARCHAR(100) NOT NULL,
-    region       VARCHAR(50)  NOT NULL, -- use blank string to indicate not present
-    stack        VARCHAR(255) NOT NULL, -- use blank string to indicate not present
-    cluster      VARCHAR(768) NOT NULL, -- use blank string to indicate not present
-    INDEX date_index (date)
-    )
-ENGINE=InnoDB;
+mysql> CREATE DATABASE chaosmonkey;
 ```
 
 Note: Chaos Monkey does not currently include a mechanism for purging old data.
@@ -123,6 +103,16 @@ data as needed.
 ## Write a configuration file (chaosmonkey.toml)
 
 See [[Configuration file format]] for the configuration file format.
+
+## Create the database schema
+
+Once you have created a `chaosmonkey` database and have populated the
+configuration file with the database credentials, add the tables to the database
+by doing:
+
+```
+chaosmonkey migrate
+```
 
 ### Verifying Chaos Monkey is configured properly
 
