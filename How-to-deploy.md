@@ -6,12 +6,12 @@ for other users to get up and running quickly.
 ## Prerequisites
 
 * [Spinnaker]
-* MySQL
+* MySQL (5.6 or later)
 
 To use this version of Chaos Monkey, you must be using [Spinnaker] to manage your applications. Spinnaker is the
 continuous delivery platform that we use at Netflix.
 
-Chaos Monkey also requires a MySQL-compatible database.
+Chaos Monkey also requires a MySQL-compatible database, version 5.6 or later.
 
 [Spinnaker]: http://www.spinnaker.io/
 
@@ -113,6 +113,7 @@ by doing:
 ```
 chaosmonkey migrate
 ```
+
 
 ### Verifying Chaos Monkey is configured properly
 
