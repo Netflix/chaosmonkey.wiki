@@ -11,3 +11,4 @@
 * Development
   * [[Running tests]]
   * [[Running locally]]
+  * [[Vendoring dependencies]]
