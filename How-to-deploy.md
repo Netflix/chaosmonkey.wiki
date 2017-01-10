@@ -22,7 +22,7 @@ To build Chaos Monkey on your local machine (requires the Go
 toolchain).
 
 ```
-go install github.com/netflix/chaosmonkey/bin/chaosmonkey
+go install github.com/Netflix/chaosmonkey/bin/chaosmonkey
 ```
 
 This will install a `chaosmonkey` binary in your `$GOBIN` directory.
