@@ -51,6 +51,7 @@ start_hour = 9                     # time during day when starts terminating
 end_hour = 15                      # time during day when stops terminating
 
 # tzdata format, see TZ column in https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+# Other allowed values: "UTC", "Local"
 time_zone = "America/Los_Angeles"  # time zone used by start.hour and end.hour
 
 term_account = "root"              # account used to run the term_path command
