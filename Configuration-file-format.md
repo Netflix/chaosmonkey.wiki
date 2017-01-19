@@ -50,7 +50,7 @@ accounts = []                      # list of Spinnaker accounts with chaos monke
 start_hour = 9                     # time during day when starts terminating
 end_hour = 15                      # time during day when stops terminating
 
-# IANA format, see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+# tzdata format, see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 time_zone = "America/Los_Angeles"  # time zone used by start.hour and end.hour
 
 term_account = "root"              # account used to run the term_path command
